@@ -44,6 +44,7 @@ Now you can choose between these available languages:
 - Danish (`da`)
 - Dutch (`nl`)
 - English (`en`)
+- Farsi (Persian) (`fa`)
 - French (`fr`)
 - German (`de`)
 - Italian (`it`)
